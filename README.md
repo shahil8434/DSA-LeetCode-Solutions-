@@ -571,6 +571,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 | [1321-restaurant-growth](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Medium/1321-restaurant-growth/) | Medium |
 | [1341-movie-rating](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Medium/1341-movie-rating/) | Medium |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Easy/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
+| [1527-patients-with-a-condition](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Easy/1527-patients-with-a-condition/) | Easy |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Easy/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Easy/1633-percentage-of-users-attended-a-contest/) | Easy |
 | [1661-average-time-of-process-per-machine](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Easy/1661-average-time-of-process-per-machine/) | Easy |
