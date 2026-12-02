@@ -542,6 +542,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0176-second-highest-salary](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Medium/0176-second-highest-salary/) | Medium |
 | [0180-consecutive-numbers](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Medium/0180-consecutive-numbers/) | Medium |
 | [0184-department-highest-salary](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Medium/0184-department-highest-salary/) | Medium |
 | [0185-department-top-three-salaries](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/MySQL/Hard/0185-department-top-three-salaries/) | Hard |
