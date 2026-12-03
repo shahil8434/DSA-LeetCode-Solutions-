@@ -132,6 +132,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/0012-integer-to-roman/) | Medium |
 | [0076-minimum-window-substring](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/0076-minimum-window-substring/) | Hard |
 | [0141-linked-list-cycle](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/0142-linked-list-cycle-ii/) | Medium |
@@ -172,6 +173,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/0012-integer-to-roman/) | Medium |
 | [0020-valid-parentheses](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Hard/0032-longest-valid-parentheses/) | Hard |
@@ -339,6 +341,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/0009-palindrome-number/) | Easy |
+| [0012-integer-to-roman](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/0012-integer-to-roman/) | Medium |
 | [0060-permutation-sequence](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Hard/0060-permutation-sequence/) | Hard |
 | [0263-ugly-number](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/0263-ugly-number/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/0405-convert-a-number-to-hexadecimal/) | Easy |
