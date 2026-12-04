@@ -220,6 +220,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 | [3707-equal-score-substrings](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3707-equal-score-substrings/) | Easy |
 | [3813-vowel-consonant-score](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3813-vowel-consonant-score/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/3968-maximum-manhattan-distance-after-all-moves/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -270,6 +271,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/2491-divide-players-into-teams-of-equal-skill/) | Medium |
 | [2540-minimum-common-value](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/2540-minimum-common-value/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
