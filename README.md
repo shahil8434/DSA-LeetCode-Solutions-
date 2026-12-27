@@ -227,6 +227,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 | [3813-vowel-consonant-score](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3813-vowel-consonant-score/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3894-traffic-signal-color/) | Easy |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/3968-maximum-manhattan-distance-after-all-moves/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -398,6 +399,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 | [3871-count-commas-in-range-ii](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3894-traffic-signal-color/) | Easy |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/3968-maximum-manhattan-distance-after-all-moves/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -476,6 +478,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 | [3813-vowel-consonant-score](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3813-vowel-consonant-score/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/3894-traffic-signal-color/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
