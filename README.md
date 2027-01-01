@@ -99,6 +99,7 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Hard/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0209-minimum-size-subarray-sum](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/0278-first-bad-version/) | Easy |
 | [0611-valid-triangle-number](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/0611-valid-triangle-number/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Medium/1004-max-consecutive-ones-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -644,4 +645,8 @@ A curated collection of my Data Structures &amp; Algorithms solutions in Java, s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Hard/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/shahil8434/DSA-LeetCode-Solutions-/tree/main/Java/Easy/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
